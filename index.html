@@ -5,54 +5,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registration Form</title>
-    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="min-h-screen bg-slate-100 flex items-center justify-center p-5">
+<body>
 
-    <div class="w-full max-w-md bg-white p-8 rounded-2xl shadow-xl">
+    <div>
 
-        <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">
-            Registration Form
-        </h2>
+        <h2>Registration Form</h2>
 
-        <p class="text-center text-gray-500 mb-8">
-            Please enter your information
-        </p>
+        <p>Please enter your information</p>
 
-        <form action="/process" method="get" class="space-y-6">
+        <form action="/process" method="get">
 
             <div>
-                <label class="block text-gray-700 font-semibold mb-2">
-                    Name
-                </label>
-
+                <label>Name</label>
+                <br>
                 <input
                     type="text"
                     name="txt1"
-                    placeholder="Enter your Name: "
-                    class="w-full px-4 py-3 border border-gray-300 rounded-lg outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                    placeholder="Enter your Name:"
                 >
             </div>
 
-            <div>
-                <label class="block text-gray-700 font-semibold mb-2">
-                    Tell
-                </label>
+            <br>
 
+            <div>
+                <label>Tell</label>
+                <br>
                 <input
                     type="number"
                     name="txt2"
-                    placeholder="Enter your Tell: "
-                    class="w-full px-4 py-3 border border-gray-300 rounded-lg outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                    placeholder="Enter your Tell:"
                 >
             </div>
 
-            <input
-                type="submit"
-                value="save"
-                class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg cursor-pointer transition duration-300 shadow-md"
-            >
+            <br>
+
+            <input type="submit" value="save">
+
+            <p>
+                <img src="imag_3.jpg" width="300" height="350" alt="">
+                kuwaani waa dhago waa weyn
+            </p>
 
         </form>
 
